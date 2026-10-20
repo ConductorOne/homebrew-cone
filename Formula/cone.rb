@@ -5,20 +5,20 @@
 class Cone < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.0.44"
+  version "0.0.45"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/cone/releases/download/v0.0.44/cone-v0.0.44-darwin-amd64.zip"
-      sha256 "7668da1e3aa6b8668ca6863d326a49627cf4cd765a607d3bcc410d7db6d10d38"
+      url "https://github.com/ConductorOne/cone/releases/download/v0.0.45/cone-v0.0.45-darwin-amd64.zip"
+      sha256 "db7077494b599f323d92c57eecf90f2d587fd5ffcb6f0b11f16700003b506f55"
 
       def install
         bin.install "cone"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/cone/releases/download/v0.0.44/cone-v0.0.44-darwin-arm64.zip"
-      sha256 "0e8c72a2e25475a123cf2e7b1b3dbce3eba0502f2c86b86fe8600f51d2f1e7fb"
+      url "https://github.com/ConductorOne/cone/releases/download/v0.0.45/cone-v0.0.45-darwin-arm64.zip"
+      sha256 "aa4b63e09179f31cd970427b15c122ab1656afb5a4d1d64490a57601aac36819"
 
       def install
         bin.install "cone"
@@ -28,15 +28,15 @@ class Cone < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/cone/releases/download/v0.0.44/cone-v0.0.44-linux-amd64.tar.gz"
-      sha256 "fd26d7080d801f24003e9c053ff2133a12083369173a5bddd297043de5bd1dd4"
+      url "https://github.com/ConductorOne/cone/releases/download/v0.0.45/cone-v0.0.45-linux-amd64.tar.gz"
+      sha256 "b91427cfc92ce03302e75b48810856e71d76230ff491dd5a6a44b4f1eb137453"
       def install
         bin.install "cone"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/cone/releases/download/v0.0.44/cone-v0.0.44-linux-arm64.tar.gz"
-      sha256 "52546724f7e4ce24c34b8c2d7c306f2e42f100983131b49178a51da2bf54b478"
+      url "https://github.com/ConductorOne/cone/releases/download/v0.0.45/cone-v0.0.45-linux-arm64.tar.gz"
+      sha256 "db356dd5dc0b2a27a92daf41b5904c84e512a0956ded10f0f794eebd94eda11e"
       def install
         bin.install "cone"
       end
